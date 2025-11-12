@@ -1,0 +1,6 @@
+Problem 1: Estimated y(6.7) = 33.500000
+
+Problem 2: Model Comparison
+Power law: y = 21.046352 * x^-0.537409, R^2 = 0.995305, sigma = 0.212131
+Exponential: y = 12.212993 * exp(-0.058456x), R^2 = 0.873061, sigma = 1.103018
+Better fit based on R^2: Power law
